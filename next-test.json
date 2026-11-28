@@ -1,12 +1,12 @@
 {
   "channel": "test",
   "version": "0.6-E3h.9",
-  "build": 2026112809,
+  "build": 2026112810,
   "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h9_20261128.tar.gz",
-  "sha256": "2dc03d6d8814bb17fc2e950ff55c1f6713efa2fc6733bb4b16ac52a86093e999",
+  "sha256": "4938884bb689de524ce0e1702434a96ffec640c5cad72c9edaf7dd94671d91a0",
   "changelog": [
-    "Update robuster: bei einem SSL-/Netz-Aussetzer mehrere Versuche statt gleich 'kein Update'",
-    "Neue Einstellungs-Seite + Optionen aus altem EmbyFlow",
-    "Hörbuch-Player: Kapitelzeile weiss · Buchstabenleiste rechts"
+    "Update robuster: bei SSL-/Netz-Aussetzer mehrere Versuche",
+    "Einstellungs-Seite kompakter: alle Zeilen passen ohne Scrollen",
+    "Neue Einstellungen aus altem EmbyFlow · Hörbuch-Player"
   ]
 }
