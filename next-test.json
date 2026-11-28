@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.8",
-  "build": 2026112808,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h8_20261128.tar.gz",
-  "sha256": "9c59192a8f9a51e5775a13719b213d4d57dbd33bc9ade3820cacaeb2b7117891",
+  "version": "0.6-E3h.9",
+  "build": 2026112809,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h9_20261128.tar.gz",
+  "sha256": "2dc03d6d8814bb17fc2e950ff55c1f6713efa2fc6733bb4b16ac52a86093e999",
   "changelog": [
-    "Neue, aufgeräumte Einstellungs-Seite (Gruppen, Erklärungen)",
-    "Aus dem alten EmbyFlow: Detail-Hintergrund, Trailer an/aus, YouTube-Suche an/aus, Debug-Log",
+    "Update robuster: bei einem SSL-/Netz-Aussetzer mehrere Versuche statt gleich 'kein Update'",
+    "Neue Einstellungs-Seite + Optionen aus altem EmbyFlow",
     "Hörbuch-Player: Kapitelzeile weiss · Buchstabenleiste rechts"
   ]
 }
