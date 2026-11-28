@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.5",
-  "build": 2026112805,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h5_20261128.tar.gz",
-  "sha256": "8926d4f8dce5138dbff18ea7c4a5a88c3c66bd9d9fe7253d9912f215554e56b7",
+  "version": "0.6-E3h.6",
+  "build": 2026112806,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h6_20261128.tar.gz",
+  "sha256": "9500c77e6215a5e001d313f67ed60cbeee0ae741effb212e676131809f305b6e",
   "changelog": [
-    "Updates ab jetzt über das eigene Repo EmbyFlowNew",
-    "Buchstabenleiste rechts in den Bibliotheken (Rechts, Hoch/Runter, OK)",
+    "Probelauf: erstes Update über GitHub EmbyFlowNew",
+    "Buchstabenleiste rechts in den Bibliotheken",
     "Hörbuch-Player: neuer Hintergrund, sauberer Titel"
   ]
 }
