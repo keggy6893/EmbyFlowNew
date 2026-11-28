@@ -1,12 +1,11 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.9",
-  "build": 2026112810,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h9_20261128.tar.gz",
-  "sha256": "4938884bb689de524ce0e1702434a96ffec640c5cad72c9edaf7dd94671d91a0",
+  "version": "0.6-E3h.10",
+  "build": 2026112811,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h10_20261129.tar.gz",
+  "sha256": "b8d829be47fe99bfb7c09cca56de3a1c2982ee77432122a0a54578073067f80c",
   "changelog": [
-    "Update robuster: bei SSL-/Netz-Aussetzer mehrere Versuche",
-    "Einstellungs-Seite kompakter: alle Zeilen passen ohne Scrollen",
-    "Neue Einstellungen aus altem EmbyFlow · Hörbuch-Player"
+    "DVD-Ton-Fehler behoben: fremder Prozess, der audio0/video0 blockiert, wird nach der DVD beendet (kein Reboot mehr)",
+    "Blu-ray vom NAS mit Bild/Ton, neue Einstellungs-Seite, Buchstabenleiste"
   ]
 }
