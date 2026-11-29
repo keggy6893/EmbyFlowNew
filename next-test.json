@@ -1,12 +1,11 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.12",
-  "build": 2026112902,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h12_20261129.tar.gz",
-  "sha256": "19c8c70dc1552a5196db134bdc0bda60049b1ff0185ab047fcadf6f45feb6aed",
+  "version": "0.6-E3h.13",
+  "build": 2026112903,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h13_20261129.tar.gz",
+  "sha256": "0035076ffb6c702dd33996d20b799e650d0282e102fa2d77d32d940a411c00f4",
   "changelog": [
-    "All in one: DVDs laufen ab Werk über den eigenen Player – Bild/Ton sofort, kein Ton-Hänger, nichts umstellen",
-    "Box-DVD-Dienst mit Menü bleibt als Wahl für alle, die das Menü wollen",
-    "Blu-ray vom NAS, neue Einstellungen, Buchstabenleiste"
+    "DVD/BLU-RAY/ISO-Schild jetzt auch in der Emby-Mediathek (erkannt über VideoType/Pfad)",
+    "DVD ab Werk über eigenen Player (kein Ton-Hänger), Blu-ray vom NAS"
   ]
 }
