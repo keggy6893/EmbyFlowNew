@@ -1,11 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.11",
-  "build": 2026112901,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h11_20261129.tar.gz",
-  "sha256": "a0f43f1dede17d66df6751c73edf5bc6ec64e7c8c8b3ae4bbeaf7d2d8b6f7f71",
+  "version": "0.6-E3h.12",
+  "build": 2026112902,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h12_20261129.tar.gz",
+  "sha256": "19c8c70dc1552a5196db134bdc0bda60049b1ff0185ab047fcadf6f45feb6aed",
   "changelog": [
-    "DVD-Ton: Trailer (AAC) war nach DVD stumm, Film (AC3) ok - erzwungenen Passthrough aus der Decoder-Rücksetzung entfernt",
-    "DVD-Ton-Fix (fremder Decoder-Halter), Blu-ray vom NAS, neue Einstellungen"
+    "All in one: DVDs laufen ab Werk über den eigenen Player – Bild/Ton sofort, kein Ton-Hänger, nichts umstellen",
+    "Box-DVD-Dienst mit Menü bleibt als Wahl für alle, die das Menü wollen",
+    "Blu-ray vom NAS, neue Einstellungen, Buchstabenleiste"
   ]
 }
