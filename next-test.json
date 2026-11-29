@@ -1,11 +1,11 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.13",
-  "build": 2026112903,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h13_20261129.tar.gz",
-  "sha256": "0035076ffb6c702dd33996d20b799e650d0282e102fa2d77d32d940a411c00f4",
+  "version": "0.6-E3h.14",
+  "build": 2026112904,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h14_20261129.tar.gz",
+  "sha256": "6ceaef6ad68530b6f9a24e6e9559c4729959df77b9b5ee50db1fbedbd9863a57",
   "changelog": [
-    "DVD/BLU-RAY/ISO-Schild jetzt auch in der Emby-Mediathek (erkannt über VideoType/Pfad)",
-    "DVD ab Werk über eigenen Player (kein Ton-Hänger), Blu-ray vom NAS"
+    "DVD/BLU-RAY/ISO- und NAS-Schild jetzt auch in der Emby-Mediathek (erkannt über VideoType/Pfad)",
+    "DVD ab Werk über eigenen Player, Blu-ray vom NAS"
   ]
 }
