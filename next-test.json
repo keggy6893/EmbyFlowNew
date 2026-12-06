@@ -1,12 +1,11 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.20",
-  "build": 2026120601,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h20_20261206.tar.gz",
-  "sha256": "15cdc0c5685cc72dc93e1c856eb39270da4ec408b93a549bf3b9e3bbcd487c04",
+  "version": "0.6-E3h.21",
+  "build": 2026120602,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h21_20261206.tar.gz",
+  "sha256": "cad5c5fdb0b159668f51f6ebf8fc9d1a4278102bef07ddd6eee04571edac96fe",
   "changelog": [
-    "DVD 16:9 wird ueber die Bildgeometrie linear voll aufgezogen - kein Stauchen, kein Ruckeln (ersetzt den Policy-Stretch)",
-    "Laeuft auf allen Boxen (MIPS und ARM)",
-    "Fortschritt-Prozent in der Meine-Medien-Uebersicht"
+    "Fortschritt-Prozent jetzt auch in der Bibliothek/DVDs-Ansicht (lokal angeschaute DVDs)",
+    "MIPS-Boxen: DVD bleibt fluessig (kein Ruckeln mehr) - starke Boxen zeigen volles 16:9"
   ]
 }
