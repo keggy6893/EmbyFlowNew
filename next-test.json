@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.22",
-  "build": 2026120603,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h22_20261206.tar.gz",
-  "sha256": "ca8b2adda283dfd3691460f8f0b6257115a00df7e3cab314db0643d45e3ba8c0",
+  "version": "0.6-E3h.23",
+  "build": 2026120604,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h23_20261206.tar.gz",
+  "sha256": "e9f0448aae6cf3026eddf488c3697247dcaa2ea811e92c0b2f0e49245e994012",
   "changelog": [
-    "Trailer-Ton wieder synchron (player_client zurueck auf default; mweb lieferte itag-18 mit Audio-Vorlauf)",
-    "Fortschritt-Prozent auch in der Bibliothek/DVDs-Ansicht",
-    "MIPS-Boxen: DVD bleibt fluessig (kein Ruckeln)"
+    "Testkanal prueft jetzt praktisch bei jedem Oeffnen (kein 6h-Warten mehr fuer Tester)",
+    "Trailer-Ton wieder synchron (player_client default)",
+    "Fortschritt-Prozent auch in der Bibliothek/DVDs-Ansicht; MIPS-DVD fluessig"
   ]
 }
