@@ -1,11 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.21",
-  "build": 2026120602,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h21_20261206.tar.gz",
-  "sha256": "cad5c5fdb0b159668f51f6ebf8fc9d1a4278102bef07ddd6eee04571edac96fe",
+  "version": "0.6-E3h.22",
+  "build": 2026120603,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h22_20261206.tar.gz",
+  "sha256": "ca8b2adda283dfd3691460f8f0b6257115a00df7e3cab314db0643d45e3ba8c0",
   "changelog": [
-    "Fortschritt-Prozent jetzt auch in der Bibliothek/DVDs-Ansicht (lokal angeschaute DVDs)",
-    "MIPS-Boxen: DVD bleibt fluessig (kein Ruckeln mehr) - starke Boxen zeigen volles 16:9"
+    "Trailer-Ton wieder synchron (player_client zurueck auf default; mweb lieferte itag-18 mit Audio-Vorlauf)",
+    "Fortschritt-Prozent auch in der Bibliothek/DVDs-Ansicht",
+    "MIPS-Boxen: DVD bleibt fluessig (kein Ruckeln)"
   ]
 }
