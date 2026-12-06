@@ -1,12 +1,11 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.23",
-  "build": 2026120604,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h23_20261206.tar.gz",
-  "sha256": "e9f0448aae6cf3026eddf488c3697247dcaa2ea811e92c0b2f0e49245e994012",
+  "version": "0.6-E3h.24",
+  "build": 2026120605,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h24_20261206.tar.gz",
+  "sha256": "f1896e361ebe2a006fdda6c0702ccdc9e19d576dccd613203a928888196700ad",
   "changelog": [
-    "Testkanal prueft jetzt praktisch bei jedem Oeffnen (kein 6h-Warten mehr fuer Tester)",
-    "Trailer-Ton wieder synchron (player_client default)",
-    "Fortschritt-Prozent auch in der Bibliothek/DVDs-Ansicht; MIPS-DVD fluessig"
+    "Trailer-Client zurueck auf mweb (behebt DM-Tonversatz und GigaBlue-Haenger aus E3h.22)",
+    "Fortschritt-Prozent in Bibliothek/DVDs, MIPS-DVD fluessig, schneller Testkanal"
   ]
 }
