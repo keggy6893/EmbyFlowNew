@@ -1,11 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.14",
-  "build": 2026112904,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h14_20261129.tar.gz",
-  "sha256": "6ceaef6ad68530b6f9a24e6e9559c4729959df77b9b5ee50db1fbedbd9863a57",
+  "version": "0.6-E3h.20",
+  "build": 2026120601,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h20_20261206.tar.gz",
+  "sha256": "15cdc0c5685cc72dc93e1c856eb39270da4ec408b93a549bf3b9e3bbcd487c04",
   "changelog": [
-    "DVD/BLU-RAY/ISO- und NAS-Schild jetzt auch in der Emby-Mediathek (erkannt über VideoType/Pfad)",
-    "DVD ab Werk über eigenen Player, Blu-ray vom NAS"
+    "DVD 16:9 wird ueber die Bildgeometrie linear voll aufgezogen - kein Stauchen, kein Ruckeln (ersetzt den Policy-Stretch)",
+    "Laeuft auf allen Boxen (MIPS und ARM)",
+    "Fortschritt-Prozent in der Meine-Medien-Uebersicht"
   ]
 }
