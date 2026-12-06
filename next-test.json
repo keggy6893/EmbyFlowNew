@@ -1,11 +1,11 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.24",
-  "build": 2026120605,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h24_20261206.tar.gz",
-  "sha256": "f1896e361ebe2a006fdda6c0702ccdc9e19d576dccd613203a928888196700ad",
+  "version": "0.6-E3h.25",
+  "build": 2026120606,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h25_20261206.tar.gz",
+  "sha256": "a98d4da6dfc166db7d973e0b4823e69bfe2bb91437c421f632f18b3160e0d9eb",
   "changelog": [
-    "Trailer-Client zurueck auf mweb (behebt DM-Tonversatz und GigaBlue-Haenger aus E3h.22)",
-    "Fortschritt-Prozent in Bibliothek/DVDs, MIPS-DVD fluessig, schneller Testkanal"
+    "Trailer schaerfer: bevorzugt HLS 720p (Bild+Ton zusammen, synchron) statt 360p-Einzeldatei",
+    "Fallback 360p-Einzeldatei bleibt; Client weiter mweb (schnell, synchron)"
   ]
 }
