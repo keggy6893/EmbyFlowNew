@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.28",
-  "build": 2026120702,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h28_20261207.tar.gz",
-  "sha256": "75bcb7d7a88c381bc173fa815f24e23abe71cb304a5466d837e1a34462c48dbb",
+  "version": "0.6-E3h.29",
+  "build": 2026120704,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h29_20261207.tar.gz",
+  "sha256": "7615f1dbeabcd8178fa3fcb8eea60fe2902b10bd175bba544d479a44afd34b02",
   "changelog": [
-    "Trailer startet wieder sofort (Stream-first) statt erst herunterzuladen - kein langes 'Trailer ... 39 s' mehr",
-    "Trailer synchron: progressive Variante hat Vorrang, kein HLS-Tonversatz",
-    "Scharfer 720p-Trailer bleibt: fuer NAS-Filme laedt er im Hintergrund in den Filmordner und laeuft naechstes Mal lokal"
+    "Trailer synchron auch bei Remote-Emby: box-lokaler HD-Cache (/media/hdd) statt Filmordner",
+    "1. Start streamt sofort, im Hintergrund wird 720p heruntergeladen + gemerged",
+    "ab dem 2. Start spielt die lokale Datei - scharf und synchron wie bei EMC"
   ]
 }
