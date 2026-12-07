@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.27",
-  "build": 2026120701,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h27_20261207.tar.gz",
-  "sha256": "434041dbc09dd1d7e9fdcb1f7f0f21c1284017ee59ef4bf73199133f41109ea4",
+  "version": "0.6-E3h.28",
+  "build": 2026120702,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h28_20261207.tar.gz",
+  "sha256": "75bcb7d7a88c381bc173fa815f24e23abe71cb304a5466d837e1a34462c48dbb",
   "changelog": [
-    "Titel sauber: Ordner-Tags wie [tmdbid-..] {imdbid-..} {tvdb-..} werden entfernt (Home, Suche, Detail)",
-    "Server-Status ehrlich: eingetragen-aber-ungeprueft ist grau (UNGEPRUEFT), Gruen erst nach erfolgreichem Test",
-    "Kein Doppel in 'Weiter schauen': gleicher Titel (deutsch+englisch) wird ueber TMDb/IMDb-ID als eins erkannt"
+    "Trailer startet wieder sofort (Stream-first) statt erst herunterzuladen - kein langes 'Trailer ... 39 s' mehr",
+    "Trailer synchron: progressive Variante hat Vorrang, kein HLS-Tonversatz",
+    "Scharfer 720p-Trailer bleibt: fuer NAS-Filme laedt er im Hintergrund in den Filmordner und laeuft naechstes Mal lokal"
   ]
 }
