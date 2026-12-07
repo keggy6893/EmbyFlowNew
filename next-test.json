@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.32",
-  "build": 2026120707,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h32_20261207.tar.gz",
-  "sha256": "c29bc9410bbaa2131e8f2708ad1764646084248532575df6d89eb4ce2949a11d",
+  "version": "0.6-E3h.33",
+  "build": 2026120708,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h33_20261207.tar.gz",
+  "sha256": "0b377eed0d0b872dca22bc04211698f46e9ca869c144d6d4a6c3b5471711ad6f",
   "changelog": [
-    "Trailer jetzt synchron: gespeicherte/gecachte Trailer als progressiver Einzelstream (kein ffmpeg-Merge mehr -> kein Tonversatz)",
-    "alte, tonversetzte Trailer werden automatisch ersetzt (synchrone Fassung) - selbst abgelegte trailer.* bleiben unangetastet",
-    "Box-Cache-Dateien neu versioniert (.v2) - alte Merge-Caches werden automatisch ersetzt"
+    "Trailer jetzt HD (720p) UND synchron: beim Zusammensetzen werden die Zeitstempel korrigiert (Ton neu ausgerichtet, kein Versatz)",
+    "automatischer Rueckfall auf das sichere 360p, falls HD mal nicht klappt",
+    "Notschalter: in embyflownext_trailer_nas.json {\"hd\": false} erzwingt dauerhaft das garantiert synchrone 360p"
   ]
 }
