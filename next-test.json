@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.29",
-  "build": 2026120704,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h29_20261207.tar.gz",
-  "sha256": "7615f1dbeabcd8178fa3fcb8eea60fe2902b10bd175bba544d479a44afd34b02",
+  "version": "0.6-E3h.30",
+  "build": 2026120705,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h30_20261207.tar.gz",
+  "sha256": "f2ca559f159a526a3d26764f86c48ac2ec5ddfd7d416954da04e2135bad70145",
   "changelog": [
-    "Trailer synchron auch bei Remote-Emby: box-lokaler HD-Cache (/media/hdd) statt Filmordner",
-    "1. Start streamt sofort, im Hintergrund wird 720p heruntergeladen + gemerged",
-    "ab dem 2. Start spielt die lokale Datei - scharf und synchron wie bei EMC"
+    "Trailer wieder im Filmordner auf dem NAS (Wunsch Anskar) - eingebundene NAS wird automatisch erkannt",
+    "liest /etc/auto.network + /proc/mounts und ordnet den Emby-Filmpfad der Box-Freigabe zu (AutoFS)",
+    "Film auf dem NAS gefunden -> Trailer als <Film>-trailer.mp4 daneben; sonst box-lokaler HD-Cache als Netz"
   ]
 }
