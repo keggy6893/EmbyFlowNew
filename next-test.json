@@ -1,11 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.25",
-  "build": 2026120606,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h25_20261206.tar.gz",
-  "sha256": "a98d4da6dfc166db7d973e0b4823e69bfe2bb91437c421f632f18b3160e0d9eb",
+  "version": "0.6-E3h.27",
+  "build": 2026120701,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h27_20261207.tar.gz",
+  "sha256": "434041dbc09dd1d7e9fdcb1f7f0f21c1284017ee59ef4bf73199133f41109ea4",
   "changelog": [
-    "Trailer schaerfer: bevorzugt HLS 720p (Bild+Ton zusammen, synchron) statt 360p-Einzeldatei",
-    "Fallback 360p-Einzeldatei bleibt; Client weiter mweb (schnell, synchron)"
+    "Titel sauber: Ordner-Tags wie [tmdbid-..] {imdbid-..} {tvdb-..} werden entfernt (Home, Suche, Detail)",
+    "Server-Status ehrlich: eingetragen-aber-ungeprueft ist grau (UNGEPRUEFT), Gruen erst nach erfolgreichem Test",
+    "Kein Doppel in 'Weiter schauen': gleicher Titel (deutsch+englisch) wird ueber TMDb/IMDb-ID als eins erkannt"
   ]
 }
