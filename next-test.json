@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.31",
-  "build": 2026120706,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h31_20261207.tar.gz",
-  "sha256": "feec31e825c5bc8c87e554dc4f521057534a2b742a4021496c98bf9b76388081",
+  "version": "0.6-E3h.32",
+  "build": 2026120707,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h32_20261207.tar.gz",
+  "sha256": "c29bc9410bbaa2131e8f2708ad1764646084248532575df6d89eb4ce2949a11d",
   "changelog": [
-    "Trailer im NAS-Filmordner jetzt auch fuer DVDs (VIDEO_TS) und Blu-rays (BDMV) - Trailer landet im Film-Ordner neben fanart.jpg",
-    "NAS-Zuordnung wurzel-unabhaengig: findet den Film-Ordner auch wenn die Freigabe anders heisst (z. B. SMB dvd ts vs. NFS DVD1)",
-    "wenn kein Mount passt, steht der gemeldete Pfad im Log (FILMORDNER unbekannt: ...) zur schnellen Feinjustierung"
+    "Trailer jetzt synchron: gespeicherte/gecachte Trailer als progressiver Einzelstream (kein ffmpeg-Merge mehr -> kein Tonversatz)",
+    "alte, tonversetzte Trailer werden automatisch ersetzt (synchrone Fassung) - selbst abgelegte trailer.* bleiben unangetastet",
+    "Box-Cache-Dateien neu versioniert (.v2) - alte Merge-Caches werden automatisch ersetzt"
   ]
 }
