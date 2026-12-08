@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.35",
-  "build": 2026120710,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h35_20261208.tar.gz",
-  "sha256": "f2f754d8981ba9e52ac1056b4ccc8d8df0c9dc48c7f09a46620ff51e80546057",
+  "version": "0.6-E3h.36",
+  "build": 2026120711,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h36_20261208.tar.gz",
+  "sha256": "26c9f8d6c59e702745bc4428bb9e10927a0e85f04ba197e02c3c2e5c75006bf8",
   "changelog": [
-    "Trailer wie E2EmbyClient: HD per HLS-Stream (Bild+Ton gemuxt, synchron auf GStreamer) - kein 360p-Deckel, kein Merge",
-    "Wiedergabe streamt immer in HD; Trailer-Datei wird zusaetzlich im NAS-Filmordner abgelegt",
-    "behebt die restlichen Tonversatz-Faelle (Trailer ohne progressives Format)"
+    "Trailer wieder als Datei im NAS-Filmordner + Knopf 'Trailer (NAS)' spielt die Datei (kein Streamen mehr)",
+    "Ursache Tonversatz gefunden: 44,1-kHz-Ton driftet auf der 48-kHz-Box-Hardware weg - Trailer-Ton wird jetzt auf 48 kHz gesetzt",
+    "HD 720p ab Werk ein (Ton 48 kHz); {\"hd\": false} erzwingt sicheres 360p falls die Box 720p nicht schafft"
   ]
 }
