@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.33",
-  "build": 2026120708,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h33_20261207.tar.gz",
-  "sha256": "0b377eed0d0b872dca22bc04211698f46e9ca869c144d6d4a6c3b5471711ad6f",
+  "version": "0.6-E3h.34",
+  "build": 2026120709,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h34_20261208.tar.gz",
+  "sha256": "ff92df4b4813873174f2a5b99b7c60edf31e87fa71cc038f5ef8e575d1214a97",
   "changelog": [
-    "Trailer jetzt HD (720p) UND synchron: beim Zusammensetzen werden die Zeitstempel korrigiert (Ton neu ausgerichtet, kein Versatz)",
-    "automatischer Rueckfall auf das sichere 360p, falls HD mal nicht klappt",
-    "Notschalter: in embyflownext_trailer_nas.json {\"hd\": false} erzwingt dauerhaft das garantiert synchrone 360p"
+    "Trailer zurueck auf zuverlaessig synchron: progressives 360p (itag 18), HD ab Werk aus (720p verursacht auf der Box Tonversatz)",
+    "Trailer wird dadurch schnell gespeichert -> 'Trailer (NAS)' erscheint wieder zuverlaessig",
+    "Timeout bricht nicht mehr komplett ab, sondern faellt auf das schnelle Format zurueck"
   ]
 }
