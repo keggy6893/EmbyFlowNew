@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.34",
-  "build": 2026120709,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h34_20261208.tar.gz",
-  "sha256": "ff92df4b4813873174f2a5b99b7c60edf31e87fa71cc038f5ef8e575d1214a97",
+  "version": "0.6-E3h.35",
+  "build": 2026120710,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h35_20261208.tar.gz",
+  "sha256": "f2f754d8981ba9e52ac1056b4ccc8d8df0c9dc48c7f09a46620ff51e80546057",
   "changelog": [
-    "Trailer zurueck auf zuverlaessig synchron: progressives 360p (itag 18), HD ab Werk aus (720p verursacht auf der Box Tonversatz)",
-    "Trailer wird dadurch schnell gespeichert -> 'Trailer (NAS)' erscheint wieder zuverlaessig",
-    "Timeout bricht nicht mehr komplett ab, sondern faellt auf das schnelle Format zurueck"
+    "Trailer wie E2EmbyClient: HD per HLS-Stream (Bild+Ton gemuxt, synchron auf GStreamer) - kein 360p-Deckel, kein Merge",
+    "Wiedergabe streamt immer in HD; Trailer-Datei wird zusaetzlich im NAS-Filmordner abgelegt",
+    "behebt die restlichen Tonversatz-Faelle (Trailer ohne progressives Format)"
   ]
 }
