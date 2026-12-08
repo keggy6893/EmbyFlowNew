@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.36",
-  "build": 2026120711,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h36_20261208.tar.gz",
-  "sha256": "26c9f8d6c59e702745bc4428bb9e10927a0e85f04ba197e02c3c2e5c75006bf8",
+  "version": "0.6-E3h.37",
+  "build": 2026120712,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h37_20261208.tar.gz",
+  "sha256": "7f7fff99a4e5bf5d6909d78ee7a7b156fa9a2356f2ddf4729a4bab02d99472b4",
   "changelog": [
-    "Trailer wieder als Datei im NAS-Filmordner + Knopf 'Trailer (NAS)' spielt die Datei (kein Streamen mehr)",
-    "Ursache Tonversatz gefunden: 44,1-kHz-Ton driftet auf der 48-kHz-Box-Hardware weg - Trailer-Ton wird jetzt auf 48 kHz gesetzt",
-    "HD 720p ab Werk ein (Ton 48 kHz); {\"hd\": false} erzwingt sicheres 360p falls die Box 720p nicht schafft"
+    "Trailer jetzt garantiert synchron: nur die rohe YouTube-Datei (360p/itag 18), kein Zusammensetzen, kein Umcodieren",
+    "alte, versetzte Trailer (Creed usw.) werden automatisch durch die synchrone Fassung ersetzt - kein Loeschen noetig",
+    "HD/720p entfaellt: diese Box bekommt bearbeitete HD-Dateien nicht synchron; 360p laeuft dafuer zuverlaessig"
   ]
 }
