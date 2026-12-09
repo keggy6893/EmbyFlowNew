@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.37",
-  "build": 2026120712,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h37_20261208.tar.gz",
-  "sha256": "7f7fff99a4e5bf5d6909d78ee7a7b156fa9a2356f2ddf4729a4bab02d99472b4",
+  "version": "0.6-E3h.38",
+  "build": 2026120915,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h38_20261209.tar.gz",
+  "sha256": "5ff06fb5c99202d48a71e0f7dd80bb5de57a1bba2a6d3ab2b4fcbe0ad61e6922",
   "changelog": [
-    "Trailer jetzt garantiert synchron: nur die rohe YouTube-Datei (360p/itag 18), kein Zusammensetzen, kein Umcodieren",
-    "alte, versetzte Trailer (Creed usw.) werden automatisch durch die synchrone Fassung ersetzt - kein Loeschen noetig",
-    "HD/720p entfaellt: diese Box bekommt bearbeitete HD-Dateien nicht synchron; 360p laeuft dafuer zuverlaessig"
+    "Trailer werden auf 25 Bilder/s + 48 kHz vereinheitlicht - laeuft jetzt auch auf schwaecheren Boxen (z. B. Dreambox One) synchron",
+    "Ursache des Tonversatzes gefunden: 24p-Trailer liefen auf manchen Boxen nicht synchron (Bild haengt zurueck, Ton voraus)",
+    "alte Trailer werden beim Abspielen automatisch durch die 25p-Fassung ersetzt - kein Loeschen noetig; Boxen ohne Encoder nutzen weiter die Rohdatei"
   ]
 }
