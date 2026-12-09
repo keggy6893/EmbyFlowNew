@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.38",
-  "build": 2026120915,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h38_20261209.tar.gz",
-  "sha256": "5ff06fb5c99202d48a71e0f7dd80bb5de57a1bba2a6d3ab2b4fcbe0ad61e6922",
+  "version": "0.6-E3h.39",
+  "build": 2026120918,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h39_20261209.tar.gz",
+  "sha256": "4daa6ad6ef56fb429df9ea1afa488ef07cf63b45ff7817bdf642d3e417f426c5",
   "changelog": [
-    "Trailer werden auf 25 Bilder/s + 48 kHz vereinheitlicht - laeuft jetzt auch auf schwaecheren Boxen (z. B. Dreambox One) synchron",
-    "Ursache des Tonversatzes gefunden: 24p-Trailer liefen auf manchen Boxen nicht synchron (Bild haengt zurueck, Ton voraus)",
-    "alte Trailer werden beim Abspielen automatisch durch die 25p-Fassung ersetzt - kein Loeschen noetig; Boxen ohne Encoder nutzen weiter die Rohdatei"
+    "Trailer-Ersetzen repariert: veraltete Trailer wurden zwar erkannt, aber nicht ersetzt, wenn die alte Datei noch im Ordner lag - jetzt wird sie zuverlaessig durch die 25-fps-Fassung getauscht",
+    "nur eine Datei mit gueltiger Synchron-Marke wird als NAS-Trailer abgespielt",
+    "behebt den Creed-Tonversatz auf schwaecheren Boxen (Dreambox One) aus E3h.38"
   ]
 }
