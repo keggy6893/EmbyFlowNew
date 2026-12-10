@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.39",
-  "build": 2026120918,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h39_20261209.tar.gz",
-  "sha256": "4daa6ad6ef56fb429df9ea1afa488ef07cf63b45ff7817bdf642d3e417f426c5",
+  "version": "0.6-E3h.40",
+  "build": 2026121003,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h40_20261210.tar.gz",
+  "sha256": "9c50f5b26ba5a1910657b3bbb5680efb0e276dff867f389d342095277ed24c24",
   "changelog": [
-    "Trailer-Ersetzen repariert: veraltete Trailer wurden zwar erkannt, aber nicht ersetzt, wenn die alte Datei noch im Ordner lag - jetzt wird sie zuverlaessig durch die 25-fps-Fassung getauscht",
-    "nur eine Datei mit gueltiger Synchron-Marke wird als NAS-Trailer abgespielt",
-    "behebt den Creed-Tonversatz auf schwaecheren Boxen (Dreambox One) aus E3h.38"
+    "Trailer wieder schnell: kein Umcodieren mehr, nur das rohe synchrone 360p - erstes Holen ~15 s, gespeicherte Trailer starten sofort",
+    "TMDb-Trailer zuerst: der offizielle Trailer von themoviedb.org hat Vorrang vor Emby/KinoCheck",
+    "Hinweis: die Dreambox One kann YouTube-Trailer hardwareseitig nicht synchron abspielen - auf allen anderen Boxen laeuft es synchron"
   ]
 }
