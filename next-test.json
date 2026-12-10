@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.42",
-  "build": 2026121020,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h42_20261210.tar.gz",
-  "sha256": "bb22a8e6339de12488673eb4f4a30cb7c8f1aa18bd688e66a520f53aa6d08bed",
+  "version": "0.6-E3h.43",
+  "build": 2026121021,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h43_20261210.tar.gz",
+  "sha256": "908c2491506e54ad9f4da1ae7bfbd35092bf8bcd5502c2881c84d0885c2fb3c6",
   "changelog": [
-    "Ton nach Trailer repariert (schwache Boxen wie Dreambox One / Zgemma H17): beim Trailer-Ende/EXIT wird der Ton-Decoder hart zurueckgesetzt - kein haengender/verrueckter Ton mehr beim Zurueckschalten auf .ts-Programme",
-    "DVD-Trailer waren nicht betroffen und bleiben unveraendert; gute Boxen merken nichts",
+    "Mutant-Regress behoben: der Ton-Reset aus E3h.42 lief faelschlich auf allen Boxen - jetzt nur noch auf den Problem-Boxen (Dreambox One, Zgemma H17); gute Boxen (Mutant, VU+, GigaBlue) wieder unveraendert",
+    "erweiterbar per embyflownext_sound.json -> trailer_reset_boxes, falls weitere Boxen den Ton-Reset brauchen",
     "enthaelt E3h.41 (Trailer-Player bombensicher) und E3h.40 (schnelles Holen, TMDb zuerst)"
   ]
 }
