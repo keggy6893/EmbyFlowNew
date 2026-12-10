@@ -1,12 +1,12 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.41",
-  "build": 2026121016,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h41_20261210.tar.gz",
-  "sha256": "d8f81c401835536333d6ab874f8db0ade4b792a067a67b747daa20d875cd3d62",
+  "version": "0.6-E3h.42",
+  "build": 2026121020,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h42_20261210.tar.gz",
+  "sha256": "bb22a8e6339de12488673eb4f4a30cb7c8f1aa18bd688e66a520f53aa6d08bed",
   "changelog": [
-    "Trailer-Player bombensicher: ein fremdes Fenster (z. B. ein Update-Popup) laesst den Trailer nicht mehr als verwaisten Dienst weiterlaufen/loopen - er wird sofort gestoppt",
-    "man kommt immer wieder raus - kein Telnet-Reboot mehr noetig, wenn ein Popup ueber dem Trailer aufgeht",
-    "enthaelt E3h.40: schnelles Trailer-Holen (kein Umcodieren) und TMDb-Trailer zuerst"
+    "Ton nach Trailer repariert (schwache Boxen wie Dreambox One / Zgemma H17): beim Trailer-Ende/EXIT wird der Ton-Decoder hart zurueckgesetzt - kein haengender/verrueckter Ton mehr beim Zurueckschalten auf .ts-Programme",
+    "DVD-Trailer waren nicht betroffen und bleiben unveraendert; gute Boxen merken nichts",
+    "enthaelt E3h.41 (Trailer-Player bombensicher) und E3h.40 (schnelles Holen, TMDb zuerst)"
   ]
 }
