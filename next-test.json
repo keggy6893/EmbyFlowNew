@@ -1,12 +1,11 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.43",
-  "build": 2026121021,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h43_20261210.tar.gz",
-  "sha256": "908c2491506e54ad9f4da1ae7bfbd35092bf8bcd5502c2881c84d0885c2fb3c6",
+  "version": "0.6-E3h.44",
+  "build": 2026121216,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h44_20261212.tar.gz",
+  "sha256": "fc95562b9e0fd66d56c337448e9958733a416b995386a113e9cd0d5e5f331ca0",
   "changelog": [
-    "Mutant-Regress behoben: der Ton-Reset aus E3h.42 lief faelschlich auf allen Boxen - jetzt nur noch auf den Problem-Boxen (Dreambox One, Zgemma H17); gute Boxen (Mutant, VU+, GigaBlue) wieder unveraendert",
-    "erweiterbar per embyflownext_sound.json -> trailer_reset_boxes, falls weitere Boxen den Ton-Reset brauchen",
-    "enthaelt E3h.41 (Trailer-Player bombensicher) und E3h.40 (schnelles Holen, TMDb zuerst)"
+    "Trailer-Wechsel geglaettet: beim Umschalten auf einen anderen Film zeigt der Knopf nicht mehr kurz den Trailer des vorigen Films ('21...') und springt dann um - er laedt sofort den richtigen",
+    "enthaelt E3h.43 (Ton-Reset nur auf Problem-Boxen), E3h.41 (Player bombensicher), E3h.40 (schnelles Holen, TMDb zuerst)"
   ]
 }
