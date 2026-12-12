@@ -1,11 +1,13 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.45",
-  "build": 2026121218,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h45_20261212.tar.gz",
-  "sha256": "cb89dd73b9d046c9ed5259a52d747065c829fc9fbe7039ecf975a4e7c7dc3890",
+  "version": "0.6-E3h.46",
+  "build": 2026121221,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h46_20261212.tar.gz",
+  "sha256": "35fd3faa2f4c64d4e2af42f01dba49a6d2dfb5aa5488f5e6e0878d7095749f54",
   "changelog": [
-    "Trailer sauber auf allen Boxen: die Theme-Hintergrundmusik legt sich nicht mehr ueber einen laufenden Trailer (Ursache fuer Schwarzbild, doppelten Ton und Ton-nach-EXIT bei sofort abspielbaren NAS-Trailern)",
-    "kein Revert - schnelles Holen, TMDb zuerst und der saubere Knopf-Wechsel bleiben alle drin"
+    "Absturz behoben: DVD-Info in 'Meine Medien' stuerzte ab (fehlendes core.dvd) - laeuft jetzt ueber den geschuetzten Loader, nie wieder ModuleNotFoundError",
+    "'Detail-Hintergrund' ist jetzt der alleinige Schalter fuers Theme-Video (theme.mp4); der alte globale Theme-Modus kann es nicht mehr heimlich abwuergen",
+    "Boxen, die theme.mp4 nicht sauber darstellen (z. B. Mutant HD51), nehmen automatisch die theme.mp3 - kein Schwarzbild; per Config 'no_theme_video_boxes' ohne neuen Build erweiterbar",
+    "leerer Menuepunkt 'Updates' aus der linken Navigation entfernt"
   ]
 }
