@@ -1,13 +1,11 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.46",
-  "build": 2026121221,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h46_20261212.tar.gz",
-  "sha256": "35fd3faa2f4c64d4e2af42f01dba49a6d2dfb5aa5488f5e6e0878d7095749f54",
+  "version": "0.6-E3h.47",
+  "build": 2026121301,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h47_20261213.tar.gz",
+  "sha256": "bcd5e2fd74d8975ef53921ab2495961d88869506133e12758e18ff536d9d4e7b",
   "changelog": [
-    "Absturz behoben: DVD-Info in 'Meine Medien' stuerzte ab (fehlendes core.dvd) - laeuft jetzt ueber den geschuetzten Loader, nie wieder ModuleNotFoundError",
-    "'Detail-Hintergrund' ist jetzt der alleinige Schalter fuers Theme-Video (theme.mp4); der alte globale Theme-Modus kann es nicht mehr heimlich abwuergen",
-    "Boxen, die theme.mp4 nicht sauber darstellen (z. B. Mutant HD51), nehmen automatisch die theme.mp3 - kein Schwarzbild; per Config 'no_theme_video_boxes' ohne neuen Build erweiterbar",
-    "leerer Menuepunkt 'Updates' aus der linken Navigation entfernt"
+    "Theme-Video (theme.mp4) laeuft wieder auf dem Mutant HD51: die vorsorgliche Sperre aus E3h.46 ist entfernt - Anskars Test zeigt, dass die Box das Video ueber den 4097-Dienst sauber abspielt",
+    "Bei echten Problemboxen bleibt der Config-Schluessel 'no_theme_video_boxes' als gezielte Sperre ohne neuen Build erhalten"
   ]
 }
