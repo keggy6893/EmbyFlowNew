@@ -8,7 +8,7 @@ UA_OLD = "Mozilla/5.0 (EmbyFlowE2)"
 UA_NEW = "EmbyFlowE2/0.6 ( https://github.com/keggy6893 )"
 
 
-def http(url, ua, timeout=12):
+def req(url, ua, timeout=12):
     parts = urlsplit(url)
     host = parts.hostname
     path = (parts.path or "/") + ("?" + parts.query if parts.query else "")
@@ -26,7 +26,7 @@ def http(url, ua, timeout=12):
 
 def test(name, url, ua):
     try:
-        st, body = http(url, ua)
+        st, body = req(url, ua)
         print("%-18s HTTP %s  %d Bytes" % (name, st, len(body)))
         return st, body
     except Exception as e:
