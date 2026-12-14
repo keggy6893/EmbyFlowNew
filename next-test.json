@@ -1,16 +1,17 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.84",
-  "build": 2026121410,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h84_20261214.tar.gz",
-  "sha256": "bc267be189e22f96b4a32ef79bd0ea5e29d40cae70534642c6ec9b1f6de609b5",
+  "version": "0.6-E3h.85",
+  "build": 2026121411,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h85_20261214.tar.gz",
+  "sha256": "417615a3d806f7ad757e8c65efc48eafc8476b5ec17060d9195a94cee6b76eb5",
   "changelog": [
+    "CD1/CD2 werden zu einem Album zusammengefasst (Ordner nebeneinander oder Unterordner CD1/CD2) - z. B. BRAVO Hits nur noch einmal im Raster",
+    "Im Album: CD 1 / CD 2 anwaehlbar - OK spielt nur diese CD, 'Album abspielen' spielt alles",
     "Solokuenstler (z. B. Usher): rundes Kuenstlerfoto unter 'KUENSTLER' statt leerer Flaeche",
     "Alte, falsche Bandmitglieder-Listen werden nach dem Update automatisch neu geholt",
     "Musik findet jetzt von selbst Festplatte, USB und alle eingerichteten Netzlaufwerke (auch die, die erst beim Aufruf erscheinen)",
     "Cover: auch aus MP3-Dateien und - wenn keins da ist - automatisch online (iTunes)",
     "Sampler (z. B. BRAVO Hits): 'Verschiedene Interpreten', Titelliste mit Interpret",
-    "Albumtext auch bei Jubilaeums-/Deluxe-Ausgaben; Quelle zusaetzlich deutsche Wikipedia, sonst Text ueber die Band",
-    "Titelliste: Zeiten besser lesbar, Hintergrund rechts dunkler; Kaesten (Jahr/Titel/Format) auch ohne Bild sichtbar"
+    "Albumtext auch bei Jubilaeums-/Deluxe-Ausgaben; Quelle zusaetzlich deutsche Wikipedia, sonst Text ueber die Band"
   ]
 }
