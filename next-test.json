@@ -1,15 +1,16 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.83",
-  "build": 2026121409,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h83_20261214.tar.gz",
-  "sha256": "cc66647c288c54370f46e1293b05ca5d311c7a80ff2094b240a3b65c10804736",
+  "version": "0.6-E3h.84",
+  "build": 2026121410,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h84_20261214.tar.gz",
+  "sha256": "bc267be189e22f96b4a32ef79bd0ea5e29d40cae70534642c6ec9b1f6de609b5",
   "changelog": [
+    "Solokuenstler (z. B. Usher): rundes Kuenstlerfoto unter 'KUENSTLER' statt leerer Flaeche",
+    "Alte, falsche Bandmitglieder-Listen werden nach dem Update automatisch neu geholt",
     "Musik findet jetzt von selbst Festplatte, USB und alle eingerichteten Netzlaufwerke (auch die, die erst beim Aufruf erscheinen)",
     "Cover: auch aus MP3-Dateien und - wenn keins da ist - automatisch online (iTunes)",
     "Sampler (z. B. BRAVO Hits): 'Verschiedene Interpreten', Titelliste mit Interpret",
     "Albumtext auch bei Jubilaeums-/Deluxe-Ausgaben; Quelle zusaetzlich deutsche Wikipedia, sonst Text ueber die Band",
-    "Solokuenstler (z. B. Usher): keine falschen 'Bandmitglieder' mehr",
     "Titelliste: Zeiten besser lesbar, Hintergrund rechts dunkler; Kaesten (Jahr/Titel/Format) auch ohne Bild sichtbar"
   ]
 }
