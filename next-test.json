@@ -1,16 +1,17 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.87",
-  "build": 2026121413,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h87_20261214.tar.gz",
-  "sha256": "eacc3aaefba408b95731aaa408fd6c9c4b3255835a49851d0aeae80069cf5761",
+  "version": "0.6-E3h.88",
+  "build": 2026121501,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h88_20261215.tar.gz",
+  "sha256": "8c2ca82049838ac412bb79afcf89a815c2384429c71103356cdc5978729ae051",
   "changelog": [
+    "Online-Cover genauer: Sampler bekommen nur Sampler-Cover, Vol.-Nummer muss passen (kein 'Dru Hill' / 'Black Sabbath 13' mehr bei Black Hits)",
+    "Dasselbe Online-Cover wird nie mehr fuer verschiedene Alben benutzt",
+    "Falsche Online-Cover vom letzten Mal werden nach dem Update automatisch neu gesucht",
     "Navigation: Eintrag 'Musik' (Emby-Musik, nur einzelne Titel) entfernt - Musik ueber 'Musik (NAS)'",
     "Albumnamen ohne '2cd'/'2CD'-Zusatz (z. B. 'Black Hits Vol. 14')",
     "Werbe-Cover erkannt: dasselbe eingebettete Bild in vielen Alben wird ersetzt - echtes Cover kommt online",
     "CD1/CD2 werden zu einem Album zusammengefasst (Ordner nebeneinander oder Unterordner CD1/CD2) - z. B. BRAVO Hits nur noch einmal im Raster",
-    "Im Album: CD 1 / CD 2 anwaehlbar - OK spielt nur diese CD, 'Album abspielen' spielt alles",
-    "Solokuenstler (z. B. Usher): rundes Kuenstlerfoto unter 'KUENSTLER' statt leerer Flaeche",
-    "Alte, falsche Bandmitglieder-Listen werden nach dem Update automatisch neu geholt"
+    "Im Album: CD 1 / CD 2 anwaehlbar - OK spielt nur diese CD, 'Album abspielen' spielt alles"
   ]
 }
