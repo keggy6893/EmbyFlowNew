@@ -1,15 +1,15 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.79",
-  "build": 2026121405,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h79_20261214.tar.gz",
-  "sha256": "4df32c45e83058b9e610e79d07c93563ee031fffdb2d2e5a317d3b33ce0b3e8a",
+  "version": "0.6-E3h.83",
+  "build": 2026121409,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h83_20261214.tar.gz",
+  "sha256": "cc66647c288c54370f46e1293b05ca5d311c7a80ff2094b240a3b65c10804736",
   "changelog": [
-    "NEU: Musik direkt vom NAS/der Festplatte - Startseite 'Musik (NAS)': Album-Raster, Albumseite mit Text, Genre, Bandmitgliedern (Fotos), Titelliste und Player",
-    "FLAC (auch 24-bit/96 kHz) und MP3: Titel, Laenge, CD 1/CD 2 und Format werden aus den Dateien gelesen",
-    "Mehr von [Band]: alle Alben des Kuenstlers zum Blaettern (Links/Rechts), eigene Alben direkt abspielen, fehlende per QR-Code streamen/kaufen",
-    "Player: Pause deutlich sichtbar, 'Titel x von n - Als Naechstes', Album laeuft automatisch durch",
-    "Filmseite: 'Verfuegbar bei' (Abo/Leihen/Kaufen) ueber TMDb",
-    "Poster laden robuster: kurzer Server-Haenger laesst kein Poster mehr dauerhaft fehlen"
+    "Musik findet jetzt von selbst Festplatte, USB und alle eingerichteten Netzlaufwerke (auch die, die erst beim Aufruf erscheinen)",
+    "Cover: auch aus MP3-Dateien und - wenn keins da ist - automatisch online (iTunes)",
+    "Sampler (z. B. BRAVO Hits): 'Verschiedene Interpreten', Titelliste mit Interpret",
+    "Albumtext auch bei Jubilaeums-/Deluxe-Ausgaben; Quelle zusaetzlich deutsche Wikipedia, sonst Text ueber die Band",
+    "Solokuenstler (z. B. Usher): keine falschen 'Bandmitglieder' mehr",
+    "Titelliste: Zeiten besser lesbar, Hintergrund rechts dunkler; Kaesten (Jahr/Titel/Format) auch ohne Bild sichtbar"
   ]
 }
