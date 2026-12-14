@@ -1,11 +1,15 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.47",
-  "build": 2026121301,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h47_20261213.tar.gz",
-  "sha256": "bcd5e2fd74d8975ef53921ab2495961d88869506133e12758e18ff536d9d4e7b",
+  "version": "0.6-E3h.79",
+  "build": 2026121405,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h79_20261214.tar.gz",
+  "sha256": "4df32c45e83058b9e610e79d07c93563ee031fffdb2d2e5a317d3b33ce0b3e8a",
   "changelog": [
-    "Theme-Video (theme.mp4) laeuft wieder auf dem Mutant HD51: die vorsorgliche Sperre aus E3h.46 ist entfernt - Anskars Test zeigt, dass die Box das Video ueber den 4097-Dienst sauber abspielt",
-    "Bei echten Problemboxen bleibt der Config-Schluessel 'no_theme_video_boxes' als gezielte Sperre ohne neuen Build erhalten"
+    "NEU: Musik direkt vom NAS/der Festplatte - Startseite 'Musik (NAS)': Album-Raster, Albumseite mit Text, Genre, Bandmitgliedern (Fotos), Titelliste und Player",
+    "FLAC (auch 24-bit/96 kHz) und MP3: Titel, Laenge, CD 1/CD 2 und Format werden aus den Dateien gelesen",
+    "Mehr von [Band]: alle Alben des Kuenstlers zum Blaettern (Links/Rechts), eigene Alben direkt abspielen, fehlende per QR-Code streamen/kaufen",
+    "Player: Pause deutlich sichtbar, 'Titel x von n - Als Naechstes', Album laeuft automatisch durch",
+    "Filmseite: 'Verfuegbar bei' (Abo/Leihen/Kaufen) ueber TMDb",
+    "Poster laden robuster: kurzer Server-Haenger laesst kein Poster mehr dauerhaft fehlen"
   ]
 }
