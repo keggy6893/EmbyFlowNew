@@ -248,9 +248,41 @@ def main():
     say("=== EmbyFlow: Musik richtig taggen ===")
     if not load_mutagen():
         return
-    start = [a for a in sys.argv[1:] if os.path.isdir(a)] or roots()
-    say("Suche Alben ohne richtige Titel in: %s" % ", ".join(start))
-    albums = find_albums(start)
+    start = [a for a in sys.argv[1:] if os.path.isdir(a)]
+    if not start:
+        word = ask("Welches Album? Ein Wort aus dem Namen eingeben (z. B. freiheit)\n"
+                   "oder nur Enter fuer alle Alben: ")
+        if word:
+            say("Suche Ordner mit '%s' …" % word)
+            hits = []
+            for root in roots():
+                base = root.rstrip("/").count("/")
+                for folder, dirs, _f in os.walk(root):
+                    dirs[:] = [d for d in dirs if d.lower() not in SKIP and not d.startswith(".")]
+                    if folder.rstrip("/").count("/") - base > 5:
+                        dirs[:] = []
+                    elif word.lower() in os.path.basename(folder).lower() and audio_files(folder):
+                        hits.append(folder)
+            if not hits:
+                say("Kein Album-Ordner mit '%s' gefunden." % word)
+                return
+            if len(hits) > 1:
+                for i, h in enumerate(hits[:20], 1):
+                    say("  %d = %s" % (i, h))
+                pick = ask("Welche Nummer? ")
+                if not pick.isdigit() or not 1 <= int(pick) <= len(hits[:20]):
+                    say("Abbruch.")
+                    return
+                hits = [hits[int(pick) - 1]]
+            folder = hits[0]
+            files = audio_files(folder)
+            say("Album-Ordner: %s" % folder)
+            albums = [(folder, files)] if len(files) >= 1 else []
+        else:
+            start = roots()
+    if start:
+        say("Suche Alben ohne richtige Titel in: %s" % ", ".join(start))
+        albums = find_albums(start)
     if not albums:
         say("Alles gut: kein Album mit 'Track 01' oder leeren Titeln gefunden.")
         return
