@@ -1,17 +1,17 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.91",
-  "build": 2026121504,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h91_20261215.tar.gz",
-  "sha256": "30341bec1884388263a7a6db1191a2a1d3949afc48d64e3f73613cd9e351e2fa",
+  "version": "0.6-E3h.92",
+  "build": 2026121505,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h92_20261215.tar.gz",
+  "sha256": "055504c4530916dedd5b2eb941c432db715327af53b2005c97e33d141e84226f",
   "changelog": [
+    "EmbyFlow (neu) steht jetzt auch direkt im Hauptmenue (MENU-Taste)",
     "Musik-Uebersicht reagiert schneller: Cover werden beim Blaettern innerhalb einer Seite nicht mehr neu geladen",
     "Hintergrundbild erst nach kurzem Stehenbleiben; Zeit-Log je Taste in /tmp/efn_music_grid.log",
     "Musik: theme.mp3 (Titelmusik von Filmen/Serien) wird nicht mehr als Album eingelesen",
     "Musik: DVD-/Blu-ray-Ordner (VIDEO_TS, BDMV) und Serienordner werden beim Musik-Scan uebersprungen",
     "Online-Cover genauer: Sampler bekommen nur Sampler-Cover, Vol.-Nummer muss passen (kein 'Dru Hill' / 'Black Sabbath 13' mehr bei Black Hits)",
     "Dasselbe Online-Cover wird nie mehr fuer verschiedene Alben benutzt",
-    "Falsche Online-Cover vom letzten Mal werden nach dem Update automatisch neu gesucht",
-    "Navigation: Eintrag 'Musik' (Emby-Musik, nur einzelne Titel) entfernt - Musik ueber 'Musik (NAS)'"
+    "Falsche Online-Cover vom letzten Mal werden nach dem Update automatisch neu gesucht"
   ]
 }
