@@ -21,7 +21,7 @@ def say(text=""):
 
 
 def get(url, binary=False):
-    req = urllib.request.Request(url, headers={"User-Agent": "EmbyFlowNext-Tagger/1"})
+    req = urllib.request.Request(url, headers={"User-Agent": "EmbyFlowNext-Tagger/1 ( https://github.com/keggy6893/EmbyFlowNew )"})
     data = urllib.request.urlopen(req, timeout=20, context=CTX).read()
     return data if binary else json.loads(data.decode("utf-8", "replace"))
 
@@ -164,14 +164,27 @@ def guess(folder, files):
 
 
 def lookup(artist, album, count):
+    """Erst iTunes, dann MusicBrainz (kennt fast jede Ausgabe). Nur bei genau gleicher Titelzahl."""
+    seen = []
+    coll, songs = lookup_itunes(artist, album, count, seen)
+    if not songs:
+        coll, songs = lookup_mb(artist, album, count, seen)
+    if not songs and seen:
+        say("   Gefundene Ausgaben: " + ", ".join(sorted(set(seen))[:8]))
+    return coll, songs
+
+
+def lookup_itunes(artist, album, count, seen):
     term = urllib.parse.quote((artist + " " + album).strip())
-    res = get("https://itunes.apple.com/search?term=%s&entity=album&limit=15&country=DE" % term).get("results") or []
+    res = get("https://itunes.apple.com/search?term=%s&entity=album&limit=25&country=DE" % term).get("results") or []
     want = norm(album)
     best = None
     for r in res:
+        name = norm(r.get("collectionName"))
+        if want and (want in name or name in want):
+            seen.append("%s (%s Titel)" % (r.get("collectionName"), r.get("trackCount")))
         if int(r.get("trackCount") or 0) != count:
             continue                                   # Anzahl muss genau passen, sonst lieber nichts
-        name = norm(r.get("collectionName"))
         score = 2 if name == want else (1 if want and (want in name or name in want) else 0)
         if artist and norm(artist) not in norm(r.get("artistName")) and norm(r.get("artistName")) not in norm(artist):
             continue
@@ -180,9 +193,45 @@ def lookup(artist, album, count):
     if not best:
         return None, []
     coll = best[1]
+    coll["cover_url"] = (coll.get("artworkUrl100") or "").replace("100x100", "600x600")
     songs = get("https://itunes.apple.com/lookup?id=%s&entity=song&country=DE" % coll["collectionId"]).get("results") or []
     songs = [s for s in songs if s.get("wrapperType") == "track"]
     songs.sort(key=lambda s: (int(s.get("discNumber") or 1), int(s.get("trackNumber") or 0)))
+    return coll, songs if len(songs) == count else []
+
+
+def lookup_mb(artist, album, count, seen):
+    """MusicBrainz: Ausgabe mit genau count Titeln suchen (1 Abruf/Sekunde, wie von MusicBrainz verlangt)."""
+    q = 'release:"%s" AND tracks:%d' % (album.replace('"', ""), count)
+    if artist:
+        q += ' AND artist:"%s"' % artist.replace('"', "")
+    time.sleep(1)
+    data = get("https://musicbrainz.org/ws/2/release/?fmt=json&limit=15&query=" + urllib.parse.quote(q))
+    want = norm(album)
+    rel = None
+    for r in data.get("releases") or []:
+        name = norm(r.get("title"))
+        seen.append("%s (%s Titel)" % (r.get("title"), r.get("track-count")))
+        if int(r.get("track-count") or 0) == count and want and (name == want or want in name or name in want):
+            rel = r
+            break
+    if not rel:
+        return None, []
+    time.sleep(1)
+    full = get("https://musicbrainz.org/ws/2/release/%s?fmt=json&inc=recordings+artist-credits" % rel["id"])
+    album_artist = "".join((c.get("name") or "") + (c.get("joinphrase") or "") for c in full.get("artist-credit") or [])
+    media = full.get("media") or []
+    songs = []
+    for m in media:
+        for t in m.get("tracks") or []:
+            credit = "".join((c.get("name") or "") + (c.get("joinphrase") or "")
+                             for c in t.get("artist-credit") or []) or album_artist
+            songs.append({"trackName": t.get("title") or "", "trackNumber": t.get("position") or len(songs) + 1,
+                          "trackCount": len(m.get("tracks") or []), "discNumber": m.get("position") or 1,
+                          "discCount": len(media), "artistName": credit})
+    coll = {"artistName": album_artist, "collectionName": full.get("title") or album,
+            "releaseDate": full.get("date") or "",
+            "cover_url": "https://coverartarchive.org/release/%s/front-500" % rel["id"]}
     return coll, songs if len(songs) == count else []
 
 
@@ -303,10 +352,12 @@ def main():
             say("   uebersprungen: iTunes nicht erreichbar (%s)" % type(error).__name__)
             continue
         if not coll or not songs:
-            say("   uebersprungen: kein Album mit genau %d Titeln gefunden (gesucht: %s – %s)" % (len(files), artist, album))
+            say("   uebersprungen: keine Ausgabe mit genau %d Titeln gefunden (gesucht: %s – %s)" % (len(files), artist, album))
             continue
-        say("   Gefunden: %s – %s (%s)" % (coll.get("artistName"), coll.get("collectionName"),
-                                         str(coll.get("releaseDate") or "")[:4]))
+        say("   Gefunden: %s – %s (%s) [%s]" % (coll.get("artistName"), coll.get("collectionName"),
+                                              str(coll.get("releaseDate") or "")[:4],
+                                              "MusicBrainz" if "musicbrainz" in coll.get("cover_url", "") or
+                                              "coverartarchive" in coll.get("cover_url", "") else "iTunes"))
         for name, s in list(zip(files, songs))[:len(files)]:
             say("   %-34s -> %d. %s" % (name[:34], int(s.get("trackNumber") or 0), s.get("trackName")))
         answer = "j" if auto else ask("   Schreiben? j = ja, n = nein, a = ja fuer alle, q = beenden: ")
@@ -319,8 +370,10 @@ def main():
             continue
         cover = b""
         try:
-            url = (coll.get("artworkUrl100") or "").replace("100x100", "600x600")
+            url = coll.get("cover_url") or ""
             cover = get(url, binary=True) if url else b""
+            if cover[:2] != b"\xff\xd8":
+                cover = b""                            # nur echtes JPEG als Cover
         except Exception:
             pass
         try:
