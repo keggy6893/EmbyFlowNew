@@ -1,10 +1,11 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.116",
-  "build": 2026121621,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h116_20261216.tar.gz",
-  "sha256": "18ff66f1ecc22e22005b032b4dba2f2580904ab52218cf51cdea40d354e7ff8a",
+  "version": "0.6-E3h.117",
+  "build": 2026121622,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h117_20261216.tar.gz",
+  "sha256": "55df6afd9a6b3e76f93aed4fe2c4b0fc4cac349631684f635d711dc47f406362",
   "changelog": [
+    "Box-Display: lange Film-/Serientitel werden kleiner in bis zu 3 Zeilen ganz angezeigt (sonst mit ...)",
     "Neu: auch bei Filmen und Serien legt EmbyFlow das Poster fuer LCD4Linux nach /tmp/.cover (nach dem Film wieder weg)",
     "Neu: eigene Anzeige auf dem Display vorn an der Box (ohne LCD4Linux): Musik mit Album-Cover, Titel, Kuenstler, Restzeit; Filme/Serien mit Poster, Titel und 'Ende um'",
     "Neu: fuer LCD4Linux (z. B. Samsung-Fotorahmen) legt EmbyFlow beim Musikhoeren das Album-Cover nach /tmp/.cover",
