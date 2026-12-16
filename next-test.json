@@ -1,10 +1,11 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.115",
-  "build": 2026121620,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h115_20261216.tar.gz",
-  "sha256": "db37a75d5a42a01db3ba515b6df63e38c9f3597775137382fa805801aef6a523",
+  "version": "0.6-E3h.116",
+  "build": 2026121621,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h116_20261216.tar.gz",
+  "sha256": "18ff66f1ecc22e22005b032b4dba2f2580904ab52218cf51cdea40d354e7ff8a",
   "changelog": [
+    "Neu: auch bei Filmen und Serien legt EmbyFlow das Poster fuer LCD4Linux nach /tmp/.cover (nach dem Film wieder weg)",
     "Neu: eigene Anzeige auf dem Display vorn an der Box (ohne LCD4Linux): Musik mit Album-Cover, Titel, Kuenstler, Restzeit; Filme/Serien mit Poster, Titel und 'Ende um'",
     "Neu: fuer LCD4Linux (z. B. Samsung-Fotorahmen) legt EmbyFlow beim Musikhoeren das Album-Cover nach /tmp/.cover",
     "Neu: NAS einbinden mit Radar: findet NAS/PCs im Heimnetz, bindet Freigaben mit einem Tastendruck ein (Gelb: Anmeldung nur wenn noetig, wird gemerkt)",
