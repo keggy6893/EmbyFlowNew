@@ -1,17 +1,16 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.92",
-  "build": 2026121505,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h92_20261215.tar.gz",
-  "sha256": "055504c4530916dedd5b2eb941c432db715327af53b2005c97e33d141e84226f",
+  "version": "0.6-E3h.115",
+  "build": 2026121620,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h115_20261216.tar.gz",
+  "sha256": "db37a75d5a42a01db3ba515b6df63e38c9f3597775137382fa805801aef6a523",
   "changelog": [
-    "EmbyFlow (neu) steht jetzt auch direkt im Hauptmenue (MENU-Taste)",
-    "Musik-Uebersicht reagiert schneller: Cover werden beim Blaettern innerhalb einer Seite nicht mehr neu geladen",
-    "Hintergrundbild erst nach kurzem Stehenbleiben; Zeit-Log je Taste in /tmp/efn_music_grid.log",
-    "Musik: theme.mp3 (Titelmusik von Filmen/Serien) wird nicht mehr als Album eingelesen",
-    "Musik: DVD-/Blu-ray-Ordner (VIDEO_TS, BDMV) und Serienordner werden beim Musik-Scan uebersprungen",
-    "Online-Cover genauer: Sampler bekommen nur Sampler-Cover, Vol.-Nummer muss passen (kein 'Dru Hill' / 'Black Sabbath 13' mehr bei Black Hits)",
-    "Dasselbe Online-Cover wird nie mehr fuer verschiedene Alben benutzt",
-    "Falsche Online-Cover vom letzten Mal werden nach dem Update automatisch neu gesucht"
+    "Neu: eigene Anzeige auf dem Display vorn an der Box (ohne LCD4Linux): Musik mit Album-Cover, Titel, Kuenstler, Restzeit; Filme/Serien mit Poster, Titel und 'Ende um'",
+    "Neu: fuer LCD4Linux (z. B. Samsung-Fotorahmen) legt EmbyFlow beim Musikhoeren das Album-Cover nach /tmp/.cover",
+    "Neu: NAS einbinden mit Radar: findet NAS/PCs im Heimnetz, bindet Freigaben mit einem Tastendruck ein (Gelb: Anmeldung nur wenn noetig, wird gemerkt)",
+    "Neu: EmbyFlow erkennt am Inhalt, was Musik, Filme und Serien sind (auch bei Freigaben mit beliebigem Namen)",
+    "Neu: Gelb auf der Startseite oeffnet die neue Anmeldung (Willkommen, Anmelden, NAS, Mit Handy); MENU bleibt die gewohnte Anmeldung",
+    "Neu: Mit Handy anmelden: QR-Code scannen, Server/Benutzer/Passwort am Handy tippen, Pruefzahl am Fernseher bestaetigen (nur im eigenen WLAN, verschluesselt)",
+    "Musik/NAS: Fertig-Anzeige zaehlt Alben, Filme und Serien richtig; Blau 'Zu den Filmen'"
   ]
 }
