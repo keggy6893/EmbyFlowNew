@@ -2,8 +2,8 @@
   "channel": "test",
   "version": "0.6-E3h.117",
   "build": 2026121622,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h117_20261216.tar.gz",
-  "sha256": "55df6afd9a6b3e76f93aed4fe2c4b0fc4cac349631684f635d711dc47f406362",
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h117_20261217.tar.gz",
+  "sha256": "45dc6555a92274d0051bdc4447aa1e0fd033bc34f45f0e9d653ff05dc9fcbb16",
   "changelog": [
     "Box-Display: lange Film-/Serientitel werden kleiner in bis zu 3 Zeilen ganz angezeigt (sonst mit ...)",
     "Neu: auch bei Filmen und Serien legt EmbyFlow das Poster fuer LCD4Linux nach /tmp/.cover (nach dem Film wieder weg)",
