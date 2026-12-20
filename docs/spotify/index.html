@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<meta name="referrer" content="no-referrer">
+<title>EmbyFlow – Spotify</title>
+<style>body{font-family:system-ui,sans-serif;background:#0C1827;color:#ECF2F7;padding:24px;font-size:18px}
+h1{color:#1ED760}.e{color:#EF4444}</style></head>
+<body><h1>EmbyFlow – Spotify</h1><p id="m">Einen Moment, zurück zur Box …</p>
+<script>
+// Leitet die Spotify-Anmeldung an die eigene Box im Heimnetz weiter. Speichert nichts, sendet nichts woanders hin.
+(function () {
+  var q = new URLSearchParams(location.search), st = q.get("state") || "", parts = st.split(".");
+  var m = document.getElementById("m");
+  function fail(t) { m.className = "e"; m.textContent = t; }
+  if (parts.length !== 2 || !/^[0-9a-f]{2,60}$/.test(parts[1])) { return fail("Ungültiger Aufruf – bitte an der Box neu starten."); }
+  var host = "";
+  for (var i = 0; i < parts[1].length; i += 2) { host += String.fromCharCode(parseInt(parts[1].substr(i, 2), 16)); }
+  if (!/^(10\.\d{1,3}|172\.(1[6-9]|2\d|3[01])|192\.168)\.\d{1,3}\.\d{1,3}:\d{2,5}$/.test(host)) {
+    return fail("Die Box-Adresse ist ungültig (nur Heimnetz erlaubt).");
+  }
+  var out = new URLSearchParams();
+  out.set("state", st);
+  if (q.get("code")) { out.set("code", q.get("code")); }
+  if (q.get("error")) { out.set("error", q.get("error")); }
+  history.replaceState(null, "", location.pathname);
+  location.replace("http://" + host + "/cb?" + out.toString());
+})();
+</script></body></html>
