@@ -24,7 +24,8 @@ else
 fi
 
 temp() {
-  for f in /proc/stb/sensors/temp0/value /proc/stb/fp/temp_sensor /sys/class/thermal/thermal_zone0/temp; do
+  for f in /proc/stb/sensors/temp0/value /proc/stb/sensors/temp/value /proc/stb/fp/temp_sensor_avs \
+           /proc/stb/fp/temp_sensor /sys/class/thermal/thermal_zone0/temp /sys/devices/virtual/thermal/thermal_zone0/temp; do
     if [ -r "$f" ]; then
       v=$(cat "$f" 2>/dev/null | tr -dc '0-9')
       [ -n "$v" ] && { [ "$v" -gt 1000 ] && v=$((v / 1000)); echo "${v} C"; return; }
@@ -39,7 +40,7 @@ top5() {
   done | sort -rn | head -5 | awk '{printf "%s%s %d MB", (NR>1?", ":""), $2, $1/1024}'
 }
 
-running() { ps 2>/dev/null | grep -i "$1" | grep -v -e grep -e boxwaechter >/dev/null && echo ja || echo NEIN; }
+running() { cat /proc/[0-9]*/comm 2>/dev/null | grep -qi "^$1" && echo ja || echo NEIN; }
 
 rotate() {
   if [ -f "$LOG" ] && [ "$(wc -c < "$LOG")" -gt 2000000 ]; then mv -f "$LOG" "$LOG.alt"; fi
@@ -56,17 +57,20 @@ rotate
 
 while true; do
   rotate
+  # Videospeicher (CMA, z. B. HD51 ~630 MB) gehoert dem Decoder -> nicht mitzaehlen
   set -- $(awk '/^MemTotal:/{t=$2} /^MemAvailable:/{a=$2} /^SwapTotal:/{st=$2} /^SwapFree:/{sf=$2}
-                END{printf "%d %d %d %d", t/1024, a/1024, (t-a)*100/t, (st-sf)/1024}' /proc/meminfo)
-  total=$1; avail=$2; used=$3; swap=$4
+                /^CmaTotal:/{ct=$2} /^CmaFree:/{cf=$2}
+                END{t2=t-ct; a2=a-cf; if(a2<0)a2=0; printf "%d %d %d %d %d", t2/1024, a2/1024, (t2-a2)*100/t2, (st-sf)/1024, ct/1024}' /proc/meminfo)
+  total=$1; avail=$2; used=$3; swap=$4; cma=$5
   tmp=$(df -m /tmp 2>/dev/null | awk 'NR==2{print $3" MB"}')
   load=$(cut -d' ' -f1-3 /proc/loadavg)
-  line="$(date '+%d.%m. %H:%M') | RAM ${used}% (frei ${avail} von ${total} MB) | Swap ${swap} MB | /tmp ${tmp} | Last ${load} | Temp $(temp) | enigma2 $(running enigma2) | oscam $(running oscam) | Groesste: $(top5)"
+  line="$(date '+%d.%m. %H:%M') | RAM ${used}% (frei ${avail} von ${total} MB, Video ${cma} MB extra) | Swap ${swap} MB | /tmp ${tmp} | Last ${load} | Temp $(temp) | enigma2 $(running enigma2) | oscam $(running oscam) | Groesste: $(top5)"
   echo "$line" >> "$LOG"
   if [ "$used" -ge "$LIMIT" ]; then
     echo "$(date '+%d.%m. %H:%M') | WARNUNG: RAM ${used}% >= ${LIMIT}% – leere Zwischenspeicher" >> "$LOG"
     sync; echo 3 > /proc/sys/vm/drop_caches 2>/dev/null
-    after=$(awk '/^MemTotal:/{t=$2} /^MemAvailable:/{a=$2} END{printf "%d", (t-a)*100/t}' /proc/meminfo)
+    after=$(awk '/^MemTotal:/{t=$2} /^MemAvailable:/{a=$2} /^CmaTotal:/{ct=$2} /^CmaFree:/{cf=$2}
+                 END{t2=t-ct; a2=a-cf; if(a2<0)a2=0; printf "%d", (t2-a2)*100/t2}' /proc/meminfo)
     echo "$(date '+%d.%m. %H:%M') | danach RAM ${after}%" >> "$LOG"
   fi
   sleep $PAUSE
