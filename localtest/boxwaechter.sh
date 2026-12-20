@@ -15,7 +15,8 @@ fi
 
 cat > $BIN <<'EOF'
 #!/bin/sh
-LIMIT=85
+LIMIT=85          # % (nur Anzeige)
+MINFREE=60        # MB: darunter wird es eng -> Warnung + Zwischenspeicher leeren
 PAUSE=120
 if [ -d /media/hdd ] && touch /media/hdd/.bw_test 2>/dev/null; then
   rm -f /media/hdd/.bw_test; LOG=/media/hdd/boxwaechter.log
@@ -64,14 +65,13 @@ while true; do
   total=$1; avail=$2; used=$3; swap=$4; cma=$5
   tmp=$(df -m /tmp 2>/dev/null | awk 'NR==2{print $3" MB"}')
   load=$(cut -d' ' -f1-3 /proc/loadavg)
-  line="$(date '+%d.%m. %H:%M') | RAM ${used}% (frei ${avail} von ${total} MB, Video ${cma} MB extra) | Swap ${swap} MB | /tmp ${tmp} | Last ${load} | Temp $(temp) | enigma2 $(running enigma2) | oscam $(running oscam) | Groesste: $(top5)"
+  line="$(date '+%d.%m. %H:%M') | frei ${avail} MB von ${total} MB (RAM ${used}%) | Swap ${swap} MB | /tmp ${tmp} | Last ${load} | Temp $(temp) | enigma2 $(running enigma2) | oscam $(running oscam) | Groesste: $(top5)"
   echo "$line" >> "$LOG"
-  if [ "$used" -ge "$LIMIT" ]; then
-    echo "$(date '+%d.%m. %H:%M') | WARNUNG: RAM ${used}% >= ${LIMIT}% – leere Zwischenspeicher" >> "$LOG"
+  if [ "$avail" -lt "$MINFREE" ]; then
+    echo "$(date '+%d.%m. %H:%M') | WARNUNG: nur noch ${avail} MB frei (< ${MINFREE} MB) – leere Zwischenspeicher" >> "$LOG"
     sync; echo 3 > /proc/sys/vm/drop_caches 2>/dev/null
-    after=$(awk '/^MemTotal:/{t=$2} /^MemAvailable:/{a=$2} /^CmaTotal:/{ct=$2} /^CmaFree:/{cf=$2}
-                 END{t2=t-ct; a2=a-cf; if(a2<0)a2=0; printf "%d", (t2-a2)*100/t2}' /proc/meminfo)
-    echo "$(date '+%d.%m. %H:%M') | danach RAM ${after}%" >> "$LOG"
+    after=$(awk '/^MemAvailable:/{a=$2} /^CmaFree:/{cf=$2} END{a2=a-cf; if(a2<0)a2=0; printf "%d", a2/1024}' /proc/meminfo)
+    echo "$(date '+%d.%m. %H:%M') | danach ${after} MB frei" >> "$LOG"
   fi
   sleep $PAUSE
 done
