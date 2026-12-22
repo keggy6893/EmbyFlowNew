@@ -1,15 +1,15 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.162",
-  "build": 2026122113,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h162_20261221.tar.gz",
-  "sha256": "179d71546446f4a0dec6780a47e8d45446055a4263584322367fe123fa184a32",
+  "version": "0.6-E3h.172",
+  "build": 2026122210,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h172_20261222.tar.gz",
+  "sha256": "cc6fc7468a8fdc0df43fd80a7f504b6162a60d7a79d7a80f284eeb97cb76e198",
   "changelog": [
-    "Eigene Schrift: EmbyFlow sieht bei jedem Skin gleich aus, kein TV-Streifen mehr am Rand",
-    "Emby-Musik wieder da (mit Cover, auch aus dem Internet) - Musik (NAS) nur noch, wenn auf NAS/USB Musik liegt",
-    "Weiterschauen zeigt auch Serien mit der naechsten Folge",
-    "Neu: Info / Einstellungen mit Server-, System- und Speicheranzeige, Leiste links neu sortiert",
-    "Serien: klarere Knoepfe (Folge 1 abspielen / Folge auswaehlen), Reiter am TV besser lesbar",
-    "Spotify ist jetzt ein eigenes Plugin; Trailer brauchen python3-yt-dlp und nodejs"
+    "Neuer Name: aus „EmbyFlow (neu)“ wird EmbyFlow",
+    "Leiste links: Verschiebemodus (MENU) und Einträge ausblenden",
+    "Info-Seite zeigt neue Updates – OK drückt das Update ein",
+    "Weiterschauen zeigt jetzt auch Serien mit der nächsten Folge",
+    "Startseite: „Abspielen“ und „Details“ mittig",
+    "Staffel- und Medien-Reiter am Fernseher besser lesbar"
   ]
 }
