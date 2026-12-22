@@ -1,15 +1,15 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.176",
-  "build": 2026122214,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h176_20261222.tar.gz",
-  "sha256": "742005d755d94777079f5d9968577c20197f9b0415ab73d3f8c802382166698b",
+  "version": "0.6-E3h.177",
+  "build": 2026122215,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h177_20261222.tar.gz",
+  "sha256": "becb2c11415b64e12dcb6fd2ac5b9a10d3f6fba3f0bf12e1d09c137bbb8cdc8d",
   "changelog": [
+    "Abspielen: doppeltes OK startet den Film nicht mehr zweimal",
+    "Kein Theme-Video mehr über oder nach dem Film",
     "NAS kurz weg: wartet bis 20 s und spielt an der Stelle weiter",
     "Fußballspiele in Weiterschauen mit Poster und Spiel-Seite",
     "Startseite: mehr Platz für die Beschreibung",
-    "Stream abgerissen: verbindet neu statt nächste Folge anzubieten",
-    "Weiterschauen lädt beim Öffnen immer neu",
-    "Protokoll ab Werk nur Fehler und Wichtiges (Debug in Einstellungen)"
+    "Stream abgerissen: verbindet neu statt nächste Folge anzubieten"
   ]
 }
