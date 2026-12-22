@@ -1,15 +1,15 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.177",
-  "build": 2026122215,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h177_20261222.tar.gz",
-  "sha256": "becb2c11415b64e12dcb6fd2ac5b9a10d3f6fba3f0bf12e1d09c137bbb8cdc8d",
+  "version": "0.6-E3h.178",
+  "build": 2026122216,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h178_20261222.tar.gz",
+  "sha256": "d8e11a54b950d1ac76f12695d64c0f44c33beb8b2c80eec227f5c6fac7b63533",
   "changelog": [
+    "Protokoll misst, wie lange der Filmstart dauert (NAS/Server)",
     "Abspielen: doppeltes OK startet den Film nicht mehr zweimal",
     "Kein Theme-Video mehr über oder nach dem Film",
     "NAS kurz weg: wartet bis 20 s und spielt an der Stelle weiter",
     "Fußballspiele in Weiterschauen mit Poster und Spiel-Seite",
-    "Startseite: mehr Platz für die Beschreibung",
-    "Stream abgerissen: verbindet neu statt nächste Folge anzubieten"
+    "Startseite: mehr Platz für die Beschreibung"
   ]
 }
