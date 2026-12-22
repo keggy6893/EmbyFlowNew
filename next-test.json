@@ -1,15 +1,15 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.175",
-  "build": 2026122213,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h175_20261222.tar.gz",
-  "sha256": "56e94957eae27874db2f8426788766b3840f191a6636a8f3953ee83d58b1ccdd",
+  "version": "0.6-E3h.176",
+  "build": 2026122214,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h176_20261222.tar.gz",
+  "sha256": "742005d755d94777079f5d9968577c20197f9b0415ab73d3f8c802382166698b",
   "changelog": [
+    "NAS kurz weg: wartet bis 20 s und spielt an der Stelle weiter",
     "Fußballspiele in Weiterschauen mit Poster und Spiel-Seite",
     "Startseite: mehr Platz für die Beschreibung",
     "Stream abgerissen: verbindet neu statt nächste Folge anzubieten",
     "Weiterschauen lädt beim Öffnen immer neu",
-    "Protokoll ab Werk nur Fehler und Wichtiges (Debug in Einstellungen)",
-    "Fortsetzen klappt jetzt auch mit ServiceApp (exteplayer3/gstplayer)"
+    "Protokoll ab Werk nur Fehler und Wichtiges (Debug in Einstellungen)"
   ]
 }
