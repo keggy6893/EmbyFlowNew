@@ -1,11 +1,11 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.178",
-  "build": 2026122216,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h178_20261222.tar.gz",
-  "sha256": "d8e11a54b950d1ac76f12695d64c0f44c33beb8b2c80eec227f5c6fac7b63533",
+  "version": "0.6-E3h.179",
+  "build": 2026122217,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h179_20261222.tar.gz",
+  "sha256": "b8f6e142d5f63a07cc82bc35ef347f8f9ecae97cb5165e020eff47dba83d9698",
   "changelog": [
-    "Protokoll misst, wie lange der Filmstart dauert (NAS/Server)",
+    "Filme von der NAS starten sofort (vorher bis 11 s Wartezeit)",
     "Abspielen: doppeltes OK startet den Film nicht mehr zweimal",
     "Kein Theme-Video mehr über oder nach dem Film",
     "NAS kurz weg: wartet bis 20 s und spielt an der Stelle weiter",
