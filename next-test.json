@@ -1,15 +1,15 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.172",
-  "build": 2026122210,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h172_20261222.tar.gz",
-  "sha256": "cc6fc7468a8fdc0df43fd80a7f504b6162a60d7a79d7a80f284eeb97cb76e198",
+  "version": "0.6-E3h.173",
+  "build": 2026122211,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h173_20261222.tar.gz",
+  "sha256": "d5321e415034a56ac6bf052935c22d9b56d3082269d9c6bbe4b225fa0a23a1df",
   "changelog": [
+    "Fortsetzen klappt jetzt auch mit ServiceApp (exteplayer3/gstplayer)",
     "Neuer Name: aus „EmbyFlow (neu)“ wird EmbyFlow",
     "Leiste links: Verschiebemodus (MENU) und Einträge ausblenden",
-    "Info-Seite zeigt neue Updates – OK drückt das Update ein",
     "Weiterschauen zeigt jetzt auch Serien mit der nächsten Folge",
-    "Startseite: „Abspielen“ und „Details“ mittig",
+    "Detailseite: Fehlermeldung zum Hintergrundbild behoben",
     "Staffel- und Medien-Reiter am Fernseher besser lesbar"
   ]
 }
