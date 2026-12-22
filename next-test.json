@@ -1,15 +1,15 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.174",
-  "build": 2026122212,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h174_20261222.tar.gz",
-  "sha256": "e647d6b819652e61cef30eeb4be6ed1aec8f2d10aa73ee478df6ac6d62f372e3",
+  "version": "0.6-E3h.175",
+  "build": 2026122213,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h175_20261222.tar.gz",
+  "sha256": "56e94957eae27874db2f8426788766b3840f191a6636a8f3953ee83d58b1ccdd",
   "changelog": [
+    "Fußballspiele in Weiterschauen mit Poster und Spiel-Seite",
+    "Startseite: mehr Platz für die Beschreibung",
     "Stream abgerissen: verbindet neu statt nächste Folge anzubieten",
     "Weiterschauen lädt beim Öffnen immer neu",
     "Protokoll ab Werk nur Fehler und Wichtiges (Debug in Einstellungen)",
-    "Fortsetzen klappt jetzt auch mit ServiceApp (exteplayer3/gstplayer)",
-    "Neuer Name: aus „EmbyFlow (neu)“ wird EmbyFlow",
-    "Leiste links: Verschiebemodus (MENU) und Einträge ausblenden"
+    "Fortsetzen klappt jetzt auch mit ServiceApp (exteplayer3/gstplayer)"
   ]
 }
