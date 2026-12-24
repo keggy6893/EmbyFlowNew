@@ -1,15 +1,15 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.179",
-  "build": 2026122217,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h179_20261222.tar.gz",
-  "sha256": "b8f6e142d5f63a07cc82bc35ef347f8f9ecae97cb5165e020eff47dba83d9698",
+  "version": "0.6-E3h.181",
+  "build": 2026122402,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h181_20261224.tar.gz",
+  "sha256": "cacecb97245a011528ad8016d939798c7b4045bc632a38f7086519f48579b38e",
   "changelog": [
+    "Dreambox: Tonversatz bei Aufnahmen wird automatisch behoben",
     "Filme von der NAS starten sofort (vorher bis 11 s Wartezeit)",
     "Abspielen: doppeltes OK startet den Film nicht mehr zweimal",
     "Kein Theme-Video mehr über oder nach dem Film",
     "NAS kurz weg: wartet bis 20 s und spielt an der Stelle weiter",
-    "Fußballspiele in Weiterschauen mit Poster und Spiel-Seite",
-    "Startseite: mehr Platz für die Beschreibung"
+    "Fußballspiele in Weiterschauen mit Poster und Spiel-Seite"
   ]
 }
