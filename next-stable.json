@@ -1,11 +1,11 @@
 {
   "channel": "stable",
-  "version": "0.6-E3h.187",
-  "build": 2026122704,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h187_20261227.tar.gz",
-  "sha256": "a569da1530ec5972b78cd452aaf63634e23da56a22cd3eae196de7d6f6884f19",
+  "version": "0.6-E3h.188",
+  "build": 2026122705,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h188_20261227.tar.gz",
+  "sha256": "cba2427b113889fbc55bdd31e03995612996e0a16ca717d8ffbb2e33cc81ad1b",
   "changelog": [
-    "DVDs von der NAS wieder in voller 16:9-Breite",
+    "DVDs in voller 16:9-Breite – jetzt auch auf weiteren Boxen",
     "FIFA & Co: Sport-Platten erscheinen von selbst links in der Leiste",
     "Profil-Übertragung nimmt angeheftete Platten (z. B. FIFA) mit",
     "Dreambox: Aufnahmen starten wieder ganz von vorn (Schnittmarken)",
