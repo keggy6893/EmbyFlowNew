@@ -24,7 +24,7 @@ ZIEL=$(cat /tmp/uefa_ziel)
 SRC=$(find /media/hdd /media/usb /media/mmc -maxdepth 3 -type d -name "UEFA EURO 2024" 2>/dev/null | head -n 1)
 if [ -n "$SRC" ]; then
   echo "Kopiere EM-Aufnahmen im Hintergrund (ca. 17 GB) – Stand: cat /tmp/uefa.log"
-  ( cp -n "$SRC"/* "$ZIEL"/ && echo "KOPIEREN FERTIG" || echo "KOPIEREN FEHLER" ) > /tmp/uefa.log 2>&1 &
+  nohup sh -c 'cp -n "$1"/* "$2"/ && echo "KOPIEREN FERTIG" || echo "KOPIEREN FEHLER"' x "$SRC" "$ZIEL" > /tmp/uefa.log 2>&1 &
 fi
 echo "=== fertig – Enigma2 startet neu ==="
 sleep 2
