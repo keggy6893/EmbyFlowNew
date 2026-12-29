@@ -1,15 +1,15 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.188",
-  "build": 2026122705,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h188_20261227.tar.gz",
-  "sha256": "cba2427b113889fbc55bdd31e03995612996e0a16ca717d8ffbb2e33cc81ad1b",
+  "version": "0.6-E3h.189",
+  "build": 2026122806,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h189_20261229.tar.gz",
+  "sha256": "7c541fa93ab5c3fe1ea61cb6c8e2e3cd8a1b1fd4cde2db8f1346a1bf62b85702",
   "changelog": [
+    "GigaBlue & Co (MIPS): DVDs breit wie in EMC und flüssig",
+    "Musik nur noch einmal: mit Musik (NAS) wird die Emby-Musik ausgeblendet",
+    "DVDs werden auf der NAS gefunden, auch wenn die Freigabe anders heißt",
     "DVDs in voller 16:9-Breite – jetzt auch auf weiteren Boxen",
     "FIFA & Co: Sport-Platten erscheinen von selbst links in der Leiste",
-    "Profil-Übertragung nimmt angeheftete Platten (z. B. FIFA) mit",
-    "Dreambox: Aufnahmen starten wieder ganz von vorn (Schnittmarken)",
-    "Dreambox: Tonversatz bei Aufnahmen wird automatisch behoben",
-    "Filme von der NAS starten sofort (vorher bis 11 s Wartezeit)"
+    "Dreambox: Aufnahmen starten wieder ganz von vorn (Schnittmarken)"
   ]
 }
