@@ -1,15 +1,15 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.190",
-  "build": 2026122907,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h190_20261229.tar.gz",
-  "sha256": "33f66641e3472c9ade52aefa952b1f8e89abf32f7134b63e8da279b94b0be335",
+  "version": "0.6-E3h.191",
+  "build": 2026122908,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h191_20261229.tar.gz",
+  "sha256": "1df97b51616301ccf6bbb57c8db1a25070b562f64302ebed1dc93ee96d814bba",
   "changelog": [
-    "Stummschaltung bleibt beim Film, auch beim DVD-Teilwechsel",
+    "TV-Ton aus: kein Sender schimmert mehr im Plugin durch",
+    "Selbst stumm geschaltet bleibt stumm, auch beim DVD-Teilwechsel",
     "Filmseite: Theme-Lautstärke mit 1 und 3, lauter voreingestellt",
     "GigaBlue & Co (MIPS): DVDs bleiben breit, auch nach 30 Minuten",
     "Musik nur noch einmal: mit Musik (NAS) wird die Emby-Musik ausgeblendet",
-    "DVDs werden auf der NAS gefunden, auch wenn die Freigabe anders heißt",
-    "DVDs in voller 16:9-Breite – jetzt auch auf weiteren Boxen"
+    "DVDs werden auf der NAS gefunden, auch wenn die Freigabe anders heißt"
   ]
 }
