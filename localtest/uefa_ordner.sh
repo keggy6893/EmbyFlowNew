@@ -1,50 +1,31 @@
 #!/bin/sh
-# Neuer Ordner "UEFA" neben "FIFA" auf der NAS, EM-Aufnahmen hineinkopieren, in Emby einbinden
-echo "=== UEFA-Ordner anlegen ==="
-FIFA=$(find /media -maxdepth 5 -type d -name FIFA 2>/dev/null | head -n 1)
-if [ -z "$FIFA" ]; then echo "FEHLER: Ordner FIFA nicht gefunden"; exit 1; fi
-UEFA="$(dirname "$FIFA")/UEFA"
-mkdir -p "$UEFA" && echo "Ordner: $UEFA" || { echo "FEHLER: Ordner nicht angelegt"; exit 1; }
-
+# UEFA wie FIFA: Ordner UEFA auf der FIFA-Platte der NAS, EM-Aufnahmen hinein, links in die Navigation heften
+echo "=== UEFA einbinden ==="
+python3 - <<'PY'
+import json, os, sys
+f = "/etc/enigma2/embyflownext_pins.json"
+try:
+    pins = json.load(open(f))
+except Exception:
+    pins = []
+fifa = [p for p in pins if str(p.get("name", "")).upper().startswith("FIFA")]
+if not fifa or not os.path.isdir(fifa[0]["path"]):
+    print("FEHLER: FIFA-Platte nicht gefunden"); sys.exit(1)
+uefa = os.path.join(fifa[0]["path"], "UEFA")
+os.makedirs(uefa, exist_ok=True)
+if not any(p.get("name") == "UEFA" for p in pins):
+    pins.append({"path": uefa, "name": "UEFA"})
+    json.dump(pins, open(f, "w"), indent=1)
+print("Ordner und Eintrag: " + uefa)
+open("/tmp/uefa_ziel", "w").write(uefa)
+PY
+[ -f /tmp/uefa_ziel ] || exit 1
+ZIEL=$(cat /tmp/uefa_ziel)
 SRC=$(find /media/hdd /media/usb /media/mmc -maxdepth 3 -type d -name "UEFA EURO 2024" 2>/dev/null | head -n 1)
 if [ -n "$SRC" ]; then
-  echo "Aufnahmen: $SRC"
-  echo "Kopiere im Hintergrund (dauert, ca. 17 GB) – Stand: cat /tmp/uefa.log"
-  ( cp -n "$SRC"/* "$UEFA"/ && echo "KOPIEREN FERTIG" || echo "KOPIEREN FEHLER" ) > /tmp/uefa.log 2>&1 &
-else
-  echo "Hinweis: Ordner 'UEFA EURO 2024' auf dieser Box nicht gefunden – Ordner UEFA ist trotzdem angelegt"
+  echo "Kopiere EM-Aufnahmen im Hintergrund (ca. 17 GB) – Stand: cat /tmp/uefa.log"
+  ( cp -n "$SRC"/* "$ZIEL"/ && echo "KOPIEREN FERTIG" || echo "KOPIEREN FEHLER" ) > /tmp/uefa.log 2>&1 &
 fi
-
-python3 - <<'PY'
-import json, sys, urllib.request
-sys.path.insert(0, "/usr/lib/enigma2/python")
-try:
-    from Plugins.Extensions.EmbyFlowNext.core import settings as S
-    st = S.get(); srv = st.servers[st.active]
-except Exception as e:
-    print("Emby: Zugangsdaten nicht lesbar (%s) – Ordner in Emby bitte von Hand hinzufügen" % e.__class__.__name__); sys.exit(0)
-base = S.normalize_address(srv.get("address"))
-auth = 'Emby UserId="", Client="EmbyFlow", Device="Box", DeviceId="uefa-setup", Version="1"'
-def call(method, path, body=None, token=None):
-    h = {"Content-Type": "application/json", "X-Emby-Authorization": auth}
-    if token: h["X-Emby-Token"] = token
-    data = json.dumps(body).encode() if body is not None else None
-    r = urllib.request.urlopen(urllib.request.Request(base + path, data=data, headers=h, method=method), timeout=20)
-    txt = r.read()
-    return json.loads(txt) if txt else None
-try:
-    token = call("POST", "/Users/AuthenticateByName", {"Username": srv.get("username"), "Pw": srv.get("password")})["AccessToken"]
-    for lib in call("GET", "/Library/VirtualFolders", token=token):
-        for loc in lib.get("Locations") or []:
-            if loc.rstrip("/\\").split("/")[-1].split("\\")[-1] == "FIFA":
-                new = loc.rstrip("/\\")[:-4] + "UEFA"
-                if new in lib["Locations"]:
-                    print("Emby: UEFA ist schon in '%s'" % lib["Name"]); sys.exit(0)
-                call("POST", "/Library/VirtualFolders/Paths?refreshLibrary=true",
-                     {"Name": lib["Name"], "PathInfo": {"Path": new}}, token)
-                print("Emby: UEFA zur Bibliothek '%s' hinzugefügt" % lib["Name"]); sys.exit(0)
-    print("Emby: keine Bibliothek mit FIFA gefunden – bitte von Hand hinzufügen")
-except Exception as e:
-    print("Emby: nicht möglich (%s) – evtl. kein Admin-Benutzer" % e.__class__.__name__)
-PY
-echo "=== fertig ==="
+echo "=== fertig – Enigma2 startet neu ==="
+sleep 2
+init 4 && sleep 3 && init 3
