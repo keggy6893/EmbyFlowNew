@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "version": "0.6-E3h.189",
-  "build": 2026122806,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h189_20261229.tar.gz",
-  "sha256": "7c541fa93ab5c3fe1ea61cb6c8e2e3cd8a1b1fd4cde2db8f1346a1bf62b85702",
+  "version": "0.6-E3h.190",
+  "build": 2026122907,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h190_20261229.tar.gz",
+  "sha256": "33f66641e3472c9ade52aefa952b1f8e89abf32f7134b63e8da279b94b0be335",
   "changelog": [
-    "GigaBlue & Co (MIPS): DVDs breit wie in EMC und flüssig",
+    "Stummschaltung bleibt beim Film, auch beim DVD-Teilwechsel",
+    "Filmseite: Theme-Lautstärke mit 1 und 3, lauter voreingestellt",
+    "GigaBlue & Co (MIPS): DVDs bleiben breit, auch nach 30 Minuten",
     "Musik nur noch einmal: mit Musik (NAS) wird die Emby-Musik ausgeblendet",
     "DVDs werden auf der NAS gefunden, auch wenn die Freigabe anders heißt",
-    "DVDs in voller 16:9-Breite – jetzt auch auf weiteren Boxen",
-    "FIFA & Co: Sport-Platten erscheinen von selbst links in der Leiste",
-    "Dreambox: Aufnahmen starten wieder ganz von vorn (Schnittmarken)"
+    "DVDs in voller 16:9-Breite – jetzt auch auf weiteren Boxen"
   ]
 }
