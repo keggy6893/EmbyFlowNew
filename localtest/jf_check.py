@@ -1,5 +1,5 @@
 # EmbyFlow: liest den AKTIVEN Server direkt aus (Bibliotheken, Zahlen, Weiterschauen) – ohne Passwoerter
-import sys
+import sys, time
 sys.path.insert(0, "/usr/lib/enigma2/python")
 from Plugins.Extensions.EmbyFlowNext.core import settings as S
 from Plugins.Extensions.EmbyFlowNext.core.emby import EmbyClient
@@ -16,6 +16,7 @@ views = c.get("/Users/{user}/Views").get("Items") or []
 print("\nBIBLIOTHEKEN auf dem Server (%d):" % len(views))
 for v in views:
     def n(t):
+        time.sleep(0.3)                     # sanft zum Server
         try:
             return c.get("/Users/{user}/Items", {"ParentId": v["Id"], "Recursive": "true", "IncludeItemTypes": t,
                                                   "Limit": "0"}).get("TotalRecordCount", 0)
