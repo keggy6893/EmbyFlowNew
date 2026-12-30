@@ -1,15 +1,15 @@
 {
   "channel": "test",
-  "version": "0.6-E3h.191",
-  "build": 2026122908,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h191_20261229.tar.gz",
-  "sha256": "1df97b51616301ccf6bbb57c8db1a25070b562f64302ebed1dc93ee96d814bba",
+  "version": "0.6-E3h.192",
+  "build": 2026123011,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h192_20261230.tar.gz",
+  "sha256": "80c6cc34934168e6c0def0d6f67f9728e5e522e3776cb22bbea8fb3aa8fbfcaf",
   "changelog": [
-    "TV-Ton aus: kein Sender schimmert mehr im Plugin durch",
-    "Selbst stumm geschaltet bleibt stumm, auch beim DVD-Teilwechsel",
-    "Filmseite: Theme-Lautstärke mit 1 und 3, lauter voreingestellt",
-    "GigaBlue & Co (MIPS): DVDs bleiben breit, auch nach 30 Minuten",
-    "Musik nur noch einmal: mit Musik (NAS) wird die Emby-Musik ausgeblendet",
-    "DVDs werden auf der NAS gefunden, auch wenn die Freigabe anders heißt"
+    "Neu: Glass-Optik für die Startseite (Einstellungen → Erweitert → Optik)",
+    "Glass: Filmbild als weicher Hintergrund, Flächen wie Milchglas",
+    "Filmseite: Theme-Video läuft auch beim ersten Öffnen mit Bild",
+    "Startseite: Filmnamen unter den Postern zweizeilig ganz sichtbar",
+    "Startseite: Farbtasten unten übersichtlich, nichts überlappt mehr",
+    "Startseite: Kästen unten etwas tiefer, alles bleibt im Kasten"
   ]
 }
