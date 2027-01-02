@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "version": "0.6-E3h.192",
-  "build": 2026123011,
-  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h192_20261230.tar.gz",
-  "sha256": "80c6cc34934168e6c0def0d6f67f9728e5e522e3776cb22bbea8fb3aa8fbfcaf",
+  "version": "0.6-E3h.193",
+  "build": 2027010218,
+  "download": "https://raw.githubusercontent.com/keggy6893/EmbyFlowNew/main/packages/EmbyFlowNext_E3h193_20270102.tar.gz",
+  "sha256": "639c6ca3911abf0a6d575ba1185af1758e6e1221deda7c94547f71cc1fb96661",
   "changelog": [
-    "Neu: Glass-Optik für die Startseite (Einstellungen → Erweitert → Optik)",
-    "Glass: Filmbild als weicher Hintergrund, Flächen wie Milchglas",
-    "Filmseite: Theme-Video läuft auch beim ersten Öffnen mit Bild",
-    "Startseite: Filmnamen unter den Postern zweizeilig ganz sichtbar",
-    "Startseite: Farbtasten unten übersichtlich, nichts überlappt mehr",
-    "Startseite: Kästen unten etwas tiefer, alles bleibt im Kasten"
+    "Neu: Jellyfin-Server werden unterstützt – EmbyFlow erkennt sie von selbst",
+    "Neu: \"Server wechseln\" oben links – OK, Server wählen, fertig",
+    "Einmal einrichten, alle Boxen: Leiste, NAS-Freigaben und Einstellungen kommen über das Konto",
+    "Nach dem Neu-Flashen nur anmelden – EmbyFlow holt den Rest selbst",
+    "Neu: nach FSK filtern – in Filme/Serien Taste MENU, z. B. \"bis FSK 12\"",
+    "Update weggedrückt? Die blaue Taste \"Update holen\" holt es jederzeit"
   ]
 }
